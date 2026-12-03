@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Universidad Autónoma Tomás Frías</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;1,400&family=Raleway:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+
+<section id="home" class="view">
+  <nav class="topbar" id="topbar">
+    <a href="#">Trámites y Servicios <i class="fa-solid fa-angle-right"></i></a>
+    <a href="#">Gaceta Normativa <i class="fa-solid fa-angle-right"></i></a>
+    <a href="#">Información Académica <i class="fa-solid fa-angle-right"></i></a>
+    <a href="#">Convenios <i class="fa-solid fa-angle-right"></i></a>
+    <a href="#">Convocatorias <i class="fa-solid fa-angle-right"></i></a>
+    <a href="#">Posgrado <i class="fa-solid fa-angle-right"></i></a>
+    <a href="#">Planificacion <i class="fa-solid fa-angle-right"></i></a>
+    <a href="#">DAF</a>
+    <a href="#">Informe Auditoria</a>
+    <a href="#">Transparencia</a>
+  </nav>
+
+  <header class="brand">
+    <img src="https://uatf.edu.bo/assets/images/brand-logo.svg" alt="Universidad Autónoma Tomás Frías">
+    <button class="burger" id="burger" aria-label="Menú"><i class="fa-solid fa-bars"></i></button>
+  </header>
+
+  <div class="marquee"><div class="marquee-track" id="marquee"></div></div>
+
+  <div class="hero">
+    <video class="hero-video" src="XIIICongreso__.mp4" autoplay muted loop playsinline><type="video/mp4"></video>
+    <a class="postula" href="#">
+      <i class="fa-solid fa-book-open"></i> Postulaciones/Nuevos estudiantes 1/2027
+    </a>
+    <div class="accesos">
+      <a href="#login" data-go="login"><i class="fa-solid fa-building-columns"></i> Estudiantes</a>
+     <a><i class="fa-solid fa-chalkboard-user"></i> Docentes</a>
+     <a><i class="fa-solid fa-newspaper"></i> Aula Virtual</a>
+     <a><i class="fa-solid fa-user"></i> Directores</a>
+    </div>
+  </div>
+
+  <main class="contenido">
+    <h2 class="titulo-centro">Nuestras Autoridades</h2>
+    <div class="rector">
+      <div class="rector-card">
+        <img src="https://uatf.edu.bo/assets/images/rector-image.jpg" alt="Rector">
+        <div class="rector-texto">
+          <p>Mi bienvenida a nuestro sitio web que recoge el entusiasmo y la dedicación de todos los miembros de esta Universidad para reafirmarnos en la visión de una Universidad de excelencia, donde la convivencia diaria en sus Campus es parte de la formación y el desarrollo personal del estudiante en conocimientos, habilidades, capacidades y valores.<br>Toda una organización a disposición de la sociedad. El estudiante va a encontrar en la Tomás Frías, un equipo de personas que le va a guiar en su proceso de aprendizaje para afrontar los retos de una sociedad en continuo cambio.</p>
+          <strong>M.Sc. Ing. David Soraide Lozano</strong>
+          <em>Rector - Universidad Autónoma Tomás Frías</em>
+        </div>
+      </div>
+    </div>
+
+    <hr class="linea-roja">
+    <h3 class="titulo-izq">Nuestras facultades</h3>
+    <div class="facultades" id="facultades"></div>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-grid">
+      <img src="https://uatf.edu.bo/assets/images/FRONTIS%20blanco.png" alt="UATF">
+      <div class="pie-col">
+        <h4>Contacto</h4>
+        <p><i class="fa-regular fa-map"></i> Serrudo s/n, esquina Av. Civica</p>
+        <p><i class="fa-solid fa-fax"></i> informaciones@uatf.edu.bo</p>
+        <p><i class="fa-solid fa-phone-volume"></i> 26227300</p>
+        <p><i class="fa-brands fa-whatsapp"></i> 72377346</p>
+      </div>
+      <div class="pie-col">
+        <h4>Menu</h4>
+        <p>U.A.T.F. Página Web</p>
+        <p>U.A.T.F. Portal Académico</p>
+        <p>Convocatorias 2023</p>
+      </div>
+    </div>
+    <div class="pie-rojo">2026 - Universidad Autónoma Tomás Frías - Unidad de Datacenter ©</div>
+  </footer>
+
+  <button class="subir" id="subir" aria-label="Subir"><i class="fa-solid fa-chevron-up"></i></button>
+</section>
+
+
+<section id="login" class="view" hidden>
+  <div class="login-bar"><span>UNIVERSIDAD AUTÓNOMA TOMAS FRÍAS</span></div>
+  <div class="login-panel">
+    <div class="login-aviso">Aqui podra Actualizar su informacion para su Carnet de Universitario, Material de Apoyo, Programación de materias y mucho mas</div>
+    <form id="form-login" novalidate>
+      <div class="fila">
+        <label for="usuario">R.U. o Usuario</label>
+        <input type="text" id="usuario" autocomplete="username">
+      </div>
+      <div class="fila">
+        <label for="clave">Contraseña o Clave</label>
+        <input type="password" id="clave" autocomplete="current-password">
+      </div>
+      <div class="fila">
+        <span></span>
+        <div>
+          <button type="submit" class="btn-azul">Iniciar Sesion</button>
+          <p class="error" id="error" hidden>Ingrese su usuario y su contraseña.</p>
+        </div>
+      </div>
+    </form>
+    <div class="tramites">
+      <a href="#">TRAMITES: Aqui puede realizar los tramites de:</a>
+      <ul>
+        <li><a href="#">Anulación de Carrera</a></li>
+        <li><a href="#">Trapasos de Carrera</a></li>
+        <li><a href="#">Cambios de Carrera</a></li>
+        <li><a href="#">Transferencias de carrera</a></li>
+      </ul>
+    </div>
+    <div class="login-pie"></div>
+  </div>
+</section>
+
+<section id="panel" class="view" hidden>
+  <aside class="side" id="side">
+    <div class="side-logo"><i class="fa-solid fa-users-gear"></i> U.A.T.F.</div>
+    <div class="side-user"><div class="avatar"></div><span id="nombre"></span></div>
+    <p class="side-gen">GENERAL</p>
+    <ul class="menu" id="menu">
+       <li><button><i class="fa-solid fa-house"></i> PRINCIPAL</button></li>
+       <li><button><i class="fa-regular fa-money-bill-1"></i> BECAS</button></li>
+       <li><button><i class="fa-solid fa-language"></i> EXTENSION LIBRE</button></li>
+       <li><button><i class="fa-solid fa-book"></i> MATRICULAS</button></li>
+       <li class="sep"><button><i class="fa-solid fa-right-left"></i> TRAMITES</button></li>
+       <li><button id="salir"><i class="fa-solid fa-book"></i> OTROS</button></li>
+    </ul>
+  </aside>
+  <div class="main">
+    <div class="main-top">
+      <button id="toggle" aria-label="Menú"><i class="fa-solid fa-bars"></i></button>
+      <span id="usuario-top"></span>
+    </div>
+    <div class="card">
+      <h5>PRINCIPAL</h5>
+      <div class="card-centro"><img src="https://estudiantes.uatf.edu.bo/images/escudouatf.png" alt="UATF"></div>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
